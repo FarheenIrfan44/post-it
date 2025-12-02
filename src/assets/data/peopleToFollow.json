@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Khan",
+    "role": "UI/UX Designer",
+    "img": "src/assets/images/8.png"
+  },
+  {
+    "id": 2,
+    "name": "Hamza Ali",
+    "role": "Full Stack Developer",
+    "img": "src/assets/images/7.png"
+  },
+  {
+    "id": 3,
+    "name": "Sara Ahmed",
+    "role": "Product Manager",
+    "img": "src/assets/images/1.png"
+  },
+  {
+    "id": 4,
+    "name": "Bilal Ahmed",
+    "role": "Mobile App Developer",
+    "img": "src/assets/images/6.png"
+  }
+]

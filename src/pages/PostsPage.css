@@ -1,0 +1,25 @@
+@media (max-width: 1200px) {
+    
+
+    .side-panel{
+        display: none;
+
+    }
+    .search-bar{
+        display: none;
+    }
+
+    .rightSide-panel{
+        display: none;
+    }
+    .main-btn{
+        display: flex;
+    }
+}
+
+@media (min-width: 1200px) {
+    .main-btn{
+        display: none;
+    }
+    
+}

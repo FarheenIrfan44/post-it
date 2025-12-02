@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Tech Giants Push AI Standards",
+    "description": "Leading companies collaborate to create global guidelines for safe AI development.",
+    "date": "2025-02-20"
+  },
+  {
+    "id": 2,
+    "title": "New JavaScript Framework Announced",
+    "description": "A lightweight, performance-focused framework enters the web development world.",
+    "date": "2025-02-18"
+  },
+  {
+    "id": 3,
+    "title": "Global Markets Hit Record High",
+    "description": "Stock markets surge as investor confidence improves across technology sectors.",
+    "date": "2025-02-17"
+  },
+  {
+    "id": 4,
+    "title": "Breakthrough in Quantum Computing",
+    "description": "Researchers unveil a quantum chip capable of solving complex problems faster than ever.",
+    "date": "2025-02-15"
+  },
+  {
+    "id": 5,
+    "title": "Electric Vehicles Adoption Increases",
+    "description": "Countries report a sharp rise in EV usage as incentives and infrastructure expand.",
+    "date": "2025-02-14"
+  }
+]
